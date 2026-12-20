@@ -1,137 +1,31 @@
-<div align="center">
+# Jonas Moralles Gonçalves
 
-# 🟢 JONAS MORALLES
+Criador da **Fábrica de Apps** — aplicativos Android e iOS feitos no Brasil para o mundo todo.
 
-### `INTELLIGENT SOLUTIONS • AI • SOFTWARE • AUTOMATION`
+## Aplicativos
 
-**Construindo soluções inteligentes para transformar ideias em produtos digitais.**
+| App | O que faz | Plataformas |
+|---|---|---|
+| **MÁTICA** | Treino de matemática em passos pequenos, do 1 + 1 aos níveis avançados | Android · iOS |
+| **Bolso em Dia** | Controle de gastos e orçamento do dia a dia | Android · iOS |
+| **PetBook** | Carteirinha, cuidados, lembretes e gastos do seu pet | Android · iOS |
+| **OilTrack** | Quilometragem por GPS e troca de óleo do veículo | Android |
+| **Babycolor** | Cores, números e sons para crianças | Android |
+| **BRAIN** | Estudo e rotina: lembretes, flashcards e materiais | Android |
+| **MonoPlay Pro** | Música e rádio | Android |
+| **Vez** | Estilo de vida e rotina | Android |
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF88)](https://github.com/jonasmgs)
-[![AI](https://img.shields.io/badge/AI-00FF88?style=for-the-badge&logo=openai&logoColor=0D1117)](#)
-[![Automation](https://img.shields.io/badge/AUTOMATION-00C853?style=for-the-badge&logo=githubactions&logoColor=white)](#)
-[![Software](https://img.shields.io/badge/SOFTWARE-0D1117?style=for-the-badge&logo=code&logoColor=00FF88)](#)
+## Como trabalho
 
-</div>
+- Um aplicativo de cada vez, testado no aparelho real antes de publicar
+- Android na Google Play e iOS na App Store, com a mesma identidade
+- Vários idiomas, preço regional para cada país
+- Sem conta e sem rastreamento: os dados ficam no aparelho do usuário
 
----
+## Projetos públicos
 
-## 🟢 SOBRE MIM
+- [Jonas Apps](https://github.com/jonasmgs/jonas-apps) — site de divulgação dos aplicativos
+- [PostFlow](https://github.com/jonasmgs/postflow-clientes) — sistema multi-clientes de postagens e leads
+- [Política de privacidade](https://github.com/jonasmgs/fabrica-de-apps-politica) — política universal dos aplicativos
 
-Sou desenvolvedor e criador de **soluções digitais inteligentes**, explorando a combinação entre software, inteligência artificial, automação e experiências modernas.
-
-Meu foco não está limitado a uma tecnologia específica. Gosto de transformar problemas em **sistemas, ferramentas e produtos**, usando a tecnologia mais adequada para cada desafio.
-
-> `IDEIAS → ARQUITETURA → IA → AUTOMAÇÃO → SOFTWARE → PRODUTO`
-
----
-
-## ⚡ O QUE EU CONSTRUO
-
-| Área | Foco |
-|---|---|
-| 🤖 **Inteligência Artificial** | Agentes, modelos, orquestração e automação inteligente |
-| 🧠 **Soluções Inteligentes** | Sistemas capazes de analisar, decidir e executar tarefas |
-| ⚙️ **Automação** | Fluxos, integrações, APIs e processos automatizados |
-| 💻 **Software** | Aplicações web, mobile, ferramentas e plataformas |
-| 📱 **Android** | Aplicações e ferramentas para o ecossistema Android |
-| 🌐 **Web & PWA** | Interfaces, sistemas web e aplicações progressivas |
-| 🛠️ **Developer Tools** | IDEs, agentes e ferramentas para acelerar desenvolvimento |
-
----
-
-## 🧠 AI ENGINEERING
-
-Uma das áreas que mais exploro é a criação de arquiteturas com **múltiplos agentes especializados** trabalhando em conjunto.
-
-```text
-                         ┌─────────────────────┐
-                         │   🟢 ORCHESTRATOR   │
-                         └──────────┬──────────┘
-                                    │
-              ┌─────────────────────┼─────────────────────┐
-              ▼                     ▼                     ▼
-        ┌───────────┐         ┌───────────┐         ┌───────────┐
-        │  CODE AI  │         │   UI AI   │         │  DEBUG AI │
-        └─────┬─────┘         └─────┬─────┘         └─────┬─────┘
-              │                     │                     │
-              └─────────────────────┼─────────────────────┘
-                                    ▼
-                         ┌─────────────────────┐
-                         │  INTELLIGENT SYSTEM │
-                         └─────────────────────┘
-```
-
-### 🟢 Estratégias que exploro
-
-`Context Injection` · `Cache First` · `Code Bank` · `Agent Orchestration` · `Context Optimization` · `Fallback Models` · `Code Generation` · `Code Review`
-
----
-
-## 🛰️ PROJETO EM DESTAQUE
-
-<div align="center">
-
-# 🟢 NINEDROID
-
-### **AI-Powered Android Development Platform**
-
-Uma plataforma experimental que combina **desenvolvimento de software + agentes de IA**, com especialistas para arquitetura, UI, código, debug, build, revisão e integração com GitHub.
-
-[🟢 **EXPLORAR NINEDROID →**](https://github.com/jonasmgs/NINEDROID)
-
-</div>
-
----
-
-## 🧩 TECNOLOGIAS
-
-<div align="center">
-
-![Kotlin](https://img.shields.io/badge/Kotlin-0D1117?style=flat-square&logo=kotlin&logoColor=00FF88)
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00FF88)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00FF88)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=00FF88)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=00FF88)
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=00FF88)
-![Android](https://img.shields.io/badge/Android-0D1117?style=flat-square&logo=android&logoColor=00FF88)
-![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=00FF88)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=00FF88)
-![AI](https://img.shields.io/badge/GENERATIVE_AI-0D1117?style=flat-square&logo=openai&logoColor=00FF88)
-
-</div>
-
----
-
-## 📂 ECOSSISTEMA DE PROJETOS
-
-Projetos públicos atuais que fazem parte do meu laboratório de desenvolvimento:
-
-- 🛰️ **[NINEDROID](https://github.com/jonasmgs/NINEDROID)** — desenvolvimento Android com agentes de IA
-- 🍽️ **[gastronom-iaa](https://github.com/jonasmgs/gastronom-iaa)** — aplicação web
-- 🏠 **[zelador](https://github.com/jonasmgs/zelador)** — aplicação / ferramenta web
-
-> 🔒 Projetos privados não são listados aqui.
-
-[🟢 **VER TODOS OS REPOSITÓRIOS PÚBLICOS →**](https://github.com/jonasmgs?tab=repositories&q=&type=public)
-
----
-
-## 🔭 VISÃO
-
-> **A tecnologia deve reduzir a distância entre uma ideia e sua execução.**
-
-Estou explorando como **IA + agentes + automação + software** podem criar ferramentas capazes de fazer cada vez mais, com menos complexidade para quem as utiliza.
-
-```text
-BUILD  →  AUTOMATE  →  INTELLIGENCE  →  IMPACT
-```
-
----
-
-<div align="center">
-
-### 🟢 CODE IS THE TOOL. INTELLIGENCE IS THE ENGINE.
-
-**Jonas Moralles · Developer & Builder**
-
-</div>
+📧 gastroon@gmail.com
